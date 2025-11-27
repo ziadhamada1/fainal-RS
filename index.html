@@ -1,0 +1,1352 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <title> -مشروع البرلس - جيوماتكس المجموعة العاشره </title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" type="image/png" href="imgs/الجامعه.jpeg">
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<!-- بدون integrity -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- الهيدر --><header>
+  <div class="top-images">
+    <img src="imgs/الجامعه.jpeg" alt="" width="100px" height="20px">
+    <img src="imgs/القسم.jpeg" alt="" width="50px" height="20px">
+  </div>
+
+  <div class="logo">
+    <h2>
+      مقرر تطبيقات الاستشعار عن بعد
+      <br>
+      اشراف : د. اسماء القرش
+      <br>
+      مشروع بحيره البرلس
+    </h2>
+  </div>
+</header>
+
+
+  
+<section id="students" class="content-section">
+  <h2>👨‍🎓 أسماء الطلاب</h2>
+
+  <div class="students-grid">
+    <div class="student-card">زياد حماده عواد</div>
+    <div class="student-card">ابراهيم احمد مرسي</div>
+    <div class="student-card">زياد ايهاب السيد</div>
+    <div class="student-card">زياد محمود احمد</div>
+    <div class="student-card">سيف الدين محمود احمد</div>
+    <div class="student-card">عمر خيري محمد</div>
+    <div class="student-card">محمد ايهاب السعيد</div>
+    <div class="student-card">مروان محمود مسعد</div>
+    <div class="student-card">يوسف سامح سيد</div>
+    <div class="student-card">اسراء عصام فريد</div>
+    <div class="student-card">الاء علام محمود</div>
+    <div class="student-card">بسمله فتحي سيف</div>
+    <div class="student-card">مريم محمد عبدالمنعم</div>
+    <div class="student-card">ملك عادل بنداري</div>
+    <div class="student-card">منار ماهر ابراهيم</div>
+  </div>
+
+  <h3>تحت إشراف: <span>د. أسماء القرش</span></h3>
+</section>
+
+
+
+
+  <!-- سكشن عن المنطقة -->
+  <section id="about" class="about-section">
+    <h2>🌿 عن منطقة البرلس / About Borollos</h2>
+    <p class="about-text">
+      بحيرة البرلس تقع شمال دلتا مصر وتعتبر من أكبر البحيرات المالحة في مصر. تتميز المنطقة بتنوع الأنشطة الاقتصادية مثل الزراعة، الصيد، والصناعة التقليدية. كما تُعد المنطقة موطناً للعديد من الطيور والمخلوقات البحرية.
+    </p>
+    <p class="about-text en">
+      Borollos Lake is located in the northern Nile Delta of Egypt and is one of the country's largest saline lakes. The area is characterized by diverse economic activities such as agriculture, fishing, and traditional industries. It is also home to various bird species and marine life.
+    </p>
+    <ul class="about-list">
+      <li>🌾 الزراعة: أراضي خصبة حول البحيرة / Agriculture: fertile lands around the lake</li>
+      <li>🎣 الصيد: مصدر غذاء ووظائف للصيادين / Fishing: food source and livelihoods</li>
+      <li>🏭 الصناعة: مصانع تقليدية ومشروعات صغيرة / Industry: traditional factories & small projects</li>
+      <li>🏞️ السياحة: زيارة البحيرة للطبيعة والطيور المهاجرة / Tourism: nature & migratory birds visits</li>
+    </ul>
+
+    <div class="about-image-container">
+      <!-- <img src="imgs/ChatGPT Image 4 أكتوبر 2025، 11_17_40 م.png" alt="بحيرة البرلس" /> -->
+    </div>
+  </section>
+  <!-- /////////////////////// -->
+   
+  <!-- إحصائيات عامة -->
+  <section id="general-stats" class="stats-section">
+    <h2>📊  إحصائيات عامة لمنطقة البرلس واهميتها الاقتصاديه</h2>
+    <div class="stats-cards">
+      <div class="stat-card">
+        <div class="stat-icon">🌾</div>
+        <div class="stat-info">
+          <h3>إجمالي مساحة الزراعة / Total Agriculture Area</h3>
+          <p>1250 فدان / feddan</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">🏡</div>
+        <div class="stat-info">
+          <h3>عدد المزارع / Number of Farms</h3>
+          <p>85 مزرعة / farms</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">🎣</div>
+        <div class="stat-info">
+          <h3>كمية الصيد السنوية / Annual Catch</h3>
+          <p>450 طن / tons</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">🌿</div>
+        <div class="stat-info">
+          <h3>المشروعات البيئية / Environmental Projects</h3>
+          <p>12 مشروع / projects</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== أقسام جديدة بعد عن البرلس ========== -->
+
+  <!-- الموقع الفلكي -->
+  <section id="location-info" class="content-section">
+    <h2>📍 الموقع الفلكي والجغرافي / Astronomical & Geographical Location</h2>
+    <p>
+      تقع بحيرة البرلس بين خطوط طول وخطوط عرض محددة وتوجد على ساحل البحر المتوسط بمحافظة كفر الشيخ.
+    </p>
+    <p class="en">
+      Borollos Lake lies within specific longitude and latitude bounds located on the Mediterranean coast in Kafr El-Sheikh Governorate.
+    </p>
+
+    <div class="location-cards">
+      <div class="loc-card">
+        <h4>خطوط الطول / Longitude</h4>
+        <p>30° 25′ E – 31° 10′ E</p>
+      </div>
+      <div class="loc-card">
+        <h4>دوائر العرض / Latitude</h4>
+        <p>31° 20′ N – 31° 35′ N</p>
+      </div>
+      <div class="loc-card">
+        <h4>المسقط المستخدم / Projection</h4>
+        <p>UTM Zone 36N (WGS 84)</p>
+      </div>
+    </div>
+
+    <!-- <div class="location-map-placeholder">
+      <img src="imgs/بحيره_البرلس.jpg" alt="موقع بحيرة البرلس على خريطة مصر" />
+      <p class="en">Placeholder map image. Replace with actual map image or embedded small map.</p>
+    </div> -->
+  </section>
+  <!-- ///////////////////////////////// -->
+
+  <!-- السلايدر الحياة البرية -->
+  <section class="wildlife-slider-section">
+    <h2>🌿 المناطق والطبيعة / Natural Areas & Wildlife</h2>
+    <div class="wildlife-slider" id="wildlifeSlider">
+      <div class="wildlife-slide active">
+        <img src="imgs/2005.png" alt="طبيعة 1" />
+        <div class="caption">  2005 </div>
+      </div>
+      <div class="wildlife-slide">
+        <img src="imgs/2005_.png" alt="طبيعة 2" />
+        <div class="caption">  2005 </div>
+      </div>
+
+      <div class="wildlife-slide">
+        <img src="imgs/20155.jpeg" alt="طبيعة 3" />
+        <div class="caption"> 2015</div>
+      </div>
+    </div>
+
+
+    
+    
+      <div class="wildlife-slide">
+        <img src="imgs/2015.png" alt="طبيعة 3" />
+        <div class="caption">   2015 </div>
+      </div>
+    </div>
+
+
+      <div class="wildlife-slide">
+        <img src="imgs/200025.png" alt="طبيعة 3" />
+        <div class="caption"> 2025</div>
+      </div>
+    </div>
+
+
+    
+    
+      <div class="wildlife-slide">
+        <img src="imgs/20025.png" alt="طبيعة 3" />
+        <div class="caption">   2025 </div>
+      </div>
+    </div>
+
+
+
+  </section>
+
+  <!-- مصادر البيانات -->
+  <section id="data-sources" class="content-section">
+    <h2>🛰️ مصادر البيانات الجغرافية / Geospatial Data Sources</h2>
+    <p>
+      الجدول التالي يوضح أنواع البيانات المستخدمة (مرئيات أقمار صناعية، DEM، خرائط طبوغرافية) ومصدر كل منها.
+    </p>
+    <p class="en">
+      The table below lists the types of data used (satellite imagery, DEM, topographic maps) and their sources.
+    </p>
+
+    <div class="data-table-wrapper">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>نوع البيانات / Data Type</th>
+            <th>القمر الصناعي / Satellite</th>
+            <th>الدقة / Resolution</th>
+            <th>السنة / Year</th>
+            <th>المصدر / Source</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td> مرئية / Optical</td>
+            <td>Landsat 9</td>
+            <td>15m</td>
+            <td>2025</td>
+            <td>USGS Earth Explorer</td>
+          </tr>
+          <tr>
+            <td>مرئية / Optical</td>
+            <td>Landsat 8</td>
+            <td>30m</td>
+            <td>2015</td>
+            <td>USGS Earth Explorer</td>
+          </tr>
+          <tr>
+            <td>مرئية / Optical</td>
+            <td>Landsat 8</td>
+            <td>30m</td>
+            <td>2005</td>
+            <td>USGS Earth Explorer</td>
+          </tr>
+
+            <tr>
+            <td>DEM</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td>USGS Earth Explorer</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- تحليل التغير LULC -->
+  <section id="lulc-change" class="content-section">
+    <h2>🌍 تحليل التغير في الغطاء الأرضي / Land Use & Land Cover Change</h2>
+    <p>
+      عرض مقارنة سابق / لاحق لصور الغطاء الأرضي لتوضيح مناطق التوسع الزراعي، تراجع المسطحات المائية، أو زيادة العمران.
+    </p>
+    <p class="en">
+      A before/after comparison of land cover images to show areas of agricultural expansion, decline of water bodies, or urban growth.
+    </p>
+
+    <!-- Simple before-after slider (replace images with actual classified maps) -->
+     
+    <div class="before-after">
+      <div class="ba-images">
+        <img src="imgs/1985.jpg" alt="قبل / Before" class="ba-before" />
+        <img src="imgs/2025.jpg" alt="بعد / After" class="ba-after" />
+      </div>
+      <input type="range" id="baRange" min="0" max="100" value="50" />
+      <div class="ba-labels">
+        <span>  سنه المنطقه (1985)</span>
+        <span class="en"> سنه (2025)</span>
+      </div>
+      <p class="caption">
+        استبدل هذه الصور بخرائط التصنيف الحقيقية (مثلاً نسخة صنفت بـ ArcGIS أو QGIS). /
+        Replace these with real classified maps (e.g., from ArcGIS/QGIS).
+      </p>
+    </div>
+  </section>
+  
+  <section id="results" class="content-section">
+    <h2>🧭 النتائج والاستنتاجات / Results & Conclusions</h2>
+    <p>
+      ملخص سريع لنتائج التحليل (حدود البحيرة، اتجاهات استخدامات الأراضي، نقاط التغير الرئيسية، توصيات للمحافظة).
+    </p>
+  
+
+    <ul class="results-list">
+      <li>تحديد حدود البحيرة بدقة باستخدام صور حديثة </li>
+      <li>رصد تراجع في المسطحات المائية عبر الزمن من الاتجاه الجنوبي الغربي </li>
+      <li>تحديد مناطق التحول في الاستخدامات (زراعة - عمران) </li>
+    </ul>
+  </section>
+
+  <!-- إحصاءات المساحات -->
+  <section id="area-stats" class="content-section">
+    <h2>📊 إحصاءات المساحات واستخدامات الأراضي / Area & Land Use Statistics</h2>
+    
+<div class="stats-table-wrapper">
+  <table class="stats-table">
+    <thead>
+      <tr>
+        <th>نوع الاستخدام / Land Use</th>
+        <th>المساحة (فدان) / Area (feddan)</th>
+        <th>النسبة / Percentage</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>زراعة / Agriculture</td>
+        <td>65,000</td>
+        <td>59%</td>
+      </tr>
+      <tr>
+        <td>صيد ومزارع سمكية / Fishing & Fish Farms</td>
+        <td>23,000</td>
+        <td>21%</td>
+      </tr>
+      <tr>
+        <td>سكنية / Residential</td>
+        <td>9,000</td>
+        <td>8%</td>
+      </tr>
+      <tr>
+        <td>أراضٍ فضاء أو رطبة / Open & Marsh</td>
+        <td>13,000</td>
+        <td>12%</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+  </section>
+
+  <!-- الأدوات الجغرافية -->
+  <section id="tools" class="content-section">
+    <h2>🧰 البرمجيات الجغرافية المستخدمة / GIS Tools Used</h2>
+  
+    <div class="tools-list">
+      <div class="tool-card">
+        <h4>ArcGIS Pro</h4>
+        <p class="en">Advanced geospatial processing & classification</p>
+      </div>
+      <div class="tool-card">
+        <h4>ArcGIS Online / StoryMaps</h4>
+        <p class="en">Create story maps, dashboards and web maps</p>
+      </div>
+      <div class="tool-card">
+        <h4>QGIS</h4>
+        <p class="en">Open-source GIS for classification & processing</p>
+      </div>
+      <div class="tool-card">
+        <h4>Copernicus / USGS / NASA</h4>
+        <p class="en">Satellite data sources</p>
+      </div>
+    </div>
+  </section>
+
+  
+<!--  //////////////////////////////////////////////////////////////////-->
+  <div class="export-buttons" style="text-align:center; margin-top:20px;">
+  <button id="exportCSV" class="btn">📊 تحميل CSV</button>
+  <button id="exportPDF" class="btn">📥 تحميل PDF</button>
+</div>
+
+
+<!-- القسم الأول -->
+<div class="hover">
+  <div class="overlay">
+    <div class="content">
+      <img src="imgs/20025.png" alt="تحليل مكاني" class="center-img">
+      <h2>📊 تقرير التحليل المكاني لمنطقة البرلس لعام 2025</h2>
+      <p>اضغط لعرض التفاصيل</p>
+      <div class="buttons">
+        <button class="btn view-btn show-map">🔍 عرض الخريطة</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- الصورة المكبرة الأولى -->
+<div class="fullscreenImage">
+  <img src="imgs/20025.png" alt="الخريطة المكبرة">
+  <button class="closeFullscreen">✖️</button>
+</div>
+
+<!-- القسم الثاني -->
+<div class="hover2">
+  <div class="overlay">
+    <div class="content">
+      <img src="imgs/2015.png" alt="تحليل مكاني" class="center-img">
+      <h2>📊 تقرير التحليل المكاني لمنطقة البرلس لعام 2015</h2>
+      <p>اضغط لعرض التفاصيل</p>
+      <div class="buttons">
+        <button class="btn view-btn show-map">🔍 عرض الخريطة</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- الصورة المكبرة الثانية -->
+<div class="fullscreenImage">
+  <img src="imgs/2015.png" alt="الخريطة المكبرة">
+  <button class="closeFullscreen">✖️</button>
+</div>
+
+
+
+
+<!-- القسم الثاني -->
+<div class="hover1">
+  <div class="overlay">
+    <div class="content">
+      <img src="imgs/2005_.png" alt="تحليل مكاني" class="center-img">
+      <h2>📊 تقرير التحليل المكاني لمنطقة البرلس لعام 2005</h2>
+      <p>اضغط لعرض التفاصيل</p>
+      <div class="buttons">
+        <button class="btn view-btn show-map">🔍 عرض الخريطة</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- الصورة المكبرة الثانية -->
+<div class="fullscreenImage">
+  <img src="imgs/2005_.png" alt="الخريطة المكبرة">
+  <button class="closeFullscreen">✖️</button>
+</div>
+
+
+
+
+
+<!-- القسم الثاني -->
+<div class="hover3">
+  <div class="overlay">
+    <div class="content">
+      <img src="imgs/الرابعه.png" alt="تحليل مكاني" class="center-img">
+      <h2>📊 shapefile من ال BBBike</h2>
+      <p>اضغط لعرض التفاصيل</p>
+      <div class="buttons">
+        <button class="btn view-btn show-map">🔍 عرض الخريطة</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- الصورة المكبرة الثانية -->
+<div class="fullscreenImage">
+  <img src="imgs/الرابعه.png" alt="الخريطة المكبرة">
+  <button class="closeFullscreen">✖️</button>
+</div>
+
+
+
+
+
+
+
+
+<!-- سكشن معرض الخرائط -->
+<section id="maps-gallery" class="content-section">
+  <h2>🗺️تحليل سطح الارض</h2>
+
+  <div class="maps-grid">
+    <div class="map-item">
+      <img src="imgs/slope.jpeg" alt="خريطة 2005">
+      <h3>خريطة slope</h3>
+    </div>
+
+    <div class="map-item">
+      <img src="imgs/hilshade.png" alt="خريطة 2015">
+      <h3>خريطة hilshade</h3>
+    </div>
+
+    <div class="map-item">
+      <img src="imgs/aspect.jpeg" alt="خريطة 2025">
+      <h3>خريطة aspect</h3>
+    </div>
+
+    <div class="map-item">
+      <img src="imgs/Screenshot 2025-10-16 223730.png" alt="خريطة إضافية">
+      <h3>خريطة contour lines</h3>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<!-- سكشن معرض الخرائط -->
+<section id="maps-gallery" class="content-section">
+  <h2>استخدام الارض</h2>
+
+  <div class="maps-grid">
+    <div class="map-item">
+      <img src="imgs/2005/roads-.jpg" alt="خريطة 2005">
+      <h3>استخدام الارض</h3>
+    </div>
+
+    <div class="map-item">
+      <img src="imgs/2005/2005.jpg" alt="خريطة 2015">
+      <h3>2005</h3>
+    </div>
+
+    <div class="map-item">
+      <img src="imgs/2015/2015.jpg" alt="خريطة 2025">
+      <h3> 2015</h3>
+    </div>
+
+    <div class="map-item">
+      <img src="imgs/2025/2025.jpg" alt="خريطة إضافية">
+      <h3>2025  </h3>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+<!-- سكشن معرض الخرائط -->
+<section id="maps-gallery" class="content-section">
+  <h2>اختلاف نسبه المساحات خلال السنوات </h2>
+
+  <div class="maps-grid">
+    <div class="map-item">
+      <img src="imgs/WhatsApp Image 2025-11-04 at 9.01.52 PM (1).jpeg" alt="خريطة 2005">
+      <h3>- </h3>
+    </div>
+
+    <div class="map-item">
+      <img src="imgs/WhatsApp Image 2025-11-04 at 9.01.52 PM.jpeg" alt="خريطة 2015">
+      <h3>-</h3>
+    </div>
+
+    <div class="map-item">
+      <img src="imgs/WhatsApp Image 2025-11-04 at 9.01.53 PM.jpeg" alt="خريطة 2025">
+      <h3> -</h3>
+    </div>
+
+    
+  </div>
+</section>
+
+
+
+
+<!-- سكشن معرض الخرائط -->
+<section id="maps-gallery" class="content-section">
+  <h2> تشرح الاعمده نمو وانحصار المساحات خلال السنوات</h2>
+
+  <div class="maps-grid">
+    <div class="map-item">
+      <img src="imgs/مسطحات مائيه.jpg" alt="خريطة 2005">
+      <h3>مسطحات مائيه</h3>
+    </div>
+
+    <div class="map-item">
+      <img src="imgs/اراضي فضاء.jpg" alt="خريطة 2015">
+      <h3>اراضي فضاء</h3>
+    </div>
+
+    <div class="map-item">
+      <img src="imgs/الاراضي الزراعيه.jpg" alt="خريطة 2025">
+      <h3>  الاراضي الزراعيه</h3>
+    </div>
+
+    <div class="map-item">
+      <img src="imgs/العمران.jpg" alt="خريطة إضافية">
+      <h3>العمران  </h3>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- سكشن معرض الخرائط -->
+<section id="maps-gallery" class="content-section">
+  <h2>توزيع المساحات  خلال السنوات </h2>
+
+  <div class="maps-grid">
+    <div class="map-item">
+      <img src="imgs/2005/3 (1).jpg" alt="خريطة 2005">
+      <h3> 2005</h3>
+    </div>
+
+    <div class="map-item">
+      <img src="imgs/2015/2 (1).jpg" alt="خريطة 2015">
+      <h3>2015</h3>
+    </div>
+
+    <div class="map-item">
+      <img src="imgs/2025/1 (1).jpg" alt="خريطة 2025">
+      <h3> 2025</h3>
+    </div>
+
+    
+  </div>
+</section>
+
+
+<!-- سكشن تحليل التغير الزمني لاستخدامات الأرض -->
+<section id="landuse-analysis" class="analysis-section">
+  <h2>📈 تحليل التغير الزمني لاستخدامات الأرض (2005 - 2025)</h2>
+
+  <div class="analysis-content">
+    <h3>🔹 الفترة من 2005 → 2025</h3>
+    <ul>
+      <li><strong>1. استمرار التوسع العمراني (الرمادي):</strong> 
+        التمدد أصبح أوضح على طول الساحل الشمالي وفي الشرق، ومناطق جديدة من الأراضي الزراعية تحولت إلى عمران.
+      </li>
+      <li><strong>2. تقلص واضح في الغطاء الأخضر (الأراضي الزراعية):</strong> 
+        خاصة في المناطق الشرقية والجنوبية، حيث أدى الزحف العمراني إلى انخفاض ملحوظ في نسبتها.
+      </li>
+      <li><strong>3. زيادة في الأراضي الخالية (الأصفر):</strong> 
+        المناطق الصفراء أصبحت أكثر انتشارًا في الجنوب والغرب، مما يشير إلى تدهور الأراضي الزراعية أو قلة النشاط الزراعي.
+      </li>
+      <li><strong>4. تغير طفيف في المسطحات المائية:</strong> 
+        يبدو أن المياه زادت قليلًا في بعض المناطق الشمالية من البحيرة (ربما توسّع أو فيضان موسمي).
+      </li>
+    </ul>
+
+    <h3>🧭 الاتجاه العام للتغير (Trend Summary)</h3>
+    <table class="trend-table">
+      <thead>
+        <tr>
+          <th>الفترة</th>
+          <th>التغير الرئيسي</th>
+          <th>الاتجاه المكاني</th>
+          <th>الملاحظة</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>2005 → 2015</td>
+          <td>زيادة في العمران – تراجع زراعي بسيط</td>
+          <td>شمال شرق وشمال</td>
+          <td>بداية التوسع الحضري حول البحيرات</td>
+        </tr>
+        <tr>
+          <td>2015 → 2025</td>
+          <td>توسع عمراني كبير – تقلص زراعي ملحوظ – زيادة أراضي خالية</td>
+          <td>شرق وجنوب شرق</td>
+          <td>تراجع الغطاء النباتي وزحف عمراني مستمر</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>🧩 التفسير العام</h3>
+    <p class="summary-text">
+      من سنة 2005 إلى 2025، نلاحظ توسعًا حضريًا واضحًا ومستمرًا، يقابله تراجع تدريجي في المساحات الزراعية، 
+      وتحول بعض المناطق المنتجة إلى أراضٍ فارغة أو جرداء. الاتجاه العام يشير إلى زيادة الضغط على الموارد الزراعية 
+      نتيجة التوسع العمراني المستمر.
+    </p>
+  </div>
+</section>
+
+
+
+
+
+<section id="maps-gallery" class="content-section">
+  <h2> خرائط تبين اختلاف مؤشر الماء خلال السنوات </h2>
+
+  <div class="maps-grid">
+    <div class="map-item">
+      <img src="imgs/التقرير الرابع/water 2005.jpeg" alt="خريطة 2005">
+      <h3> مؤشر المياه لسنه 2005</h3>
+    </div>
+
+    <div class="map-item">
+      <img src="imgs/التقرير الرابع/water 2015.jpeg" alt="خريطة 2015">
+      <h3>مؤشر المياه لسنه 2015</h3>
+    </div>
+
+    <div class="map-item">
+      <img src="imgs/التقرير الرابع/water 2025.jpeg" alt="خريطة 2025">
+      <h3>  مؤشر المياه لسنه 2015</h3>
+    </div>
+
+  
+  </div>
+</section>
+<section id="water-analysis" class="analysis-section">
+  <h2>🌊 تحليل التغير الزمني لمؤشر الماء (2005 - 2025)</h2>
+
+  <div class="analysis-content">
+    <h3>🔹 الفترة من 2005 → 2025</h3>
+    <ul>
+      <li><strong>1. انخفاض تدريجي في مؤشر الماء (السماوي/الأزرق):</strong> 
+        يظهر تراجع مستمر في قيم مؤشر الماء عبر السنوات، خصوصًا في أطراف البحيرة والمسطحات الصغيرة.
+      </li>
+      <li><strong>2. اختفاء أو تقلص المسطحات المائية الصغيرة:</strong> 
+        عدد من البرك والقنوات الجانبية التي كانت موجودة في 2005 اختفت جزئيًا في 2015 وبشكل أكبر في 2025.
+      </li>
+      <li><strong>3. زيادة المساحات الجافة (قيم NDWI السالبة):</strong> 
+        المناطق الجافة توسّعت في الجنوب والغرب، ما يشير إلى جفاف أعلى وانخفاض رطوبة التربة.
+      </li>
+      <li><strong>4. زيادة طفيفة في المياه في الجزء الشمالي:</strong> 
+        يظهر توسع بسيط في بعض المناطق شمال البحيرة، قد يكون بسبب توسّع موسمي أو تغيّر فيسولوجي.
+      </li>
+    </ul>
+
+    <h3>🧭 الاتجاه العام للتغير (Trend Summary)</h3>
+    <table class="trend-table">
+      <thead>
+        <tr>
+          <th>الفترة</th>
+          <th>التغير الرئيسي</th>
+          <th>الاتجاه المكاني</th>
+          <th>الملاحظة</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>2005 → 2015</td>
+          <td>انخفاض بسيط في مؤشر الماء – تقلص المسطحات الصغيرة</td>
+          <td>جنوب غرب وحواف البحيرة</td>
+          <td>ظهور بدايات الجفاف في المناطق الهامشية</td>
+        </tr>
+        <tr>
+          <td>2015 → 2025</td>
+          <td>انخفاض واضح – توسّع المناطق الجافة – تغيّر محدود في الشمال</td>
+          <td>جنوب وغرب – زيادة شمالية طفيفة</td>
+          <td>تراجع أكبر في NDWI مع تغيّر موسمي شمال البحيرة</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>🧩 التفسير العام</h3>
+    <p class="summary-text">
+      خلال الفترة من 2005 حتى 2025، يظهر تدهور تدريجي في مؤشر الماء نتيجة تقلص المسطحات المائية 
+      الصغيرة وزيادة الجفاف في المناطق الجنوبية والغربية. وعلى الرغم من وجود زيادة طفيفة في بعض 
+      المناطق الشمالية، إلا أن الاتجاه العام يشير إلى انخفاض واضح في الماء ورطوبة السطح على مدى السنوات.
+    </p>
+  </div>
+</section>
+
+
+
+
+<section id="maps-gallery" class="content-section">
+  <h2> خرائط تبين اختلاف مؤشر النبات خلال السنوات </h2>
+
+  
+    
+  <div class="maps-grid">
+    <div class="map-item">
+      <img src="imgs/التقرير الرابع/NDVI2005.jpeg" alt="خريطة 2005">
+
+      <h3> مؤشر المياه لسنه 2005</h3>
+
+    </div>
+
+    <div class="map-item">
+      <img src="imgs/التقرير الرابع/NDVI2015.jpeg" alt="خريطة 2005">
+      <h3> مؤشر المياه لسنه 2015</h3>
+      
+    </div>
+
+
+    <div class="map-item">
+          <img src="imgs/التقرير الرابع/NDVI 2025.jpeg" alt="خريطة 2005">
+
+      <h3>مؤشر النبات لسنه 2025</h3>
+    </div>
+
+  
+
+  
+  </div>
+</section>
+
+
+<section id="vegetation-analysis" class="analysis-section">
+  <h2>🌿 تحليل التغير الزمني للغطاء النباتي (2005 - 2025)</h2>
+
+  <div class="analysis-content">
+    <h3>🔹 الفترة من 2005 → 2025</h3>
+    <ul>
+      <li><strong>1. تراجع تدريجي في قيم مؤشر الغطاء النباتي (NDVI):</strong> 
+        تظهر قيم الـ NDVI أعلى في 2005، ثم تبدأ بالانخفاض تدريجيًا في 2015 وتصبح أقل وضوحًا في 2025، 
+        خاصة في الأطراف الزراعية والمناطق الجافة.
+      </li>
+      <li><strong>2. تقلص واضح في المساحات الخضراء الكثيفة:</strong> 
+        المناطق الزراعية الخصبة التي كانت بارزة في 2005 فقدت جزءًا من كثافتها النباتية بحلول عام 2025، 
+        خصوصًا في الشرق والجنوب.
+      </li>
+      <li><strong>3. زيادة المناطق منخفضة الغطاء النباتي (البني/الأصفر):</strong> 
+        نتيجة التحولات العمرانية والجفاف، توسعت مساحات الأرض ذات الغطاء النباتي الضعيف، 
+        خاصة في الجنوب الغربي والمناطق البعيدة عن مصادر المياه.
+      </li>
+      <li><strong>4. تحسّن محدود في بعض المناطق القريبة من المياه:</strong> 
+        بعض المناطق الزراعية القريبة من البحيرة أو القنوات شهدت ارتفاعًا بسيطًا في قيم NDVI 
+        في 2025 مقارنة بـ 2015، بسبب الري أو الأنشطة الزراعية الموسمية.
+      </li>
+    </ul>
+
+    <h3>🧭 الاتجاه العام للتغير (Trend Summary)</h3>
+    <table class="trend-table">
+      <thead>
+        <tr>
+          <th>الفترة</th>
+          <th>التغير الرئيسي</th>
+          <th>الاتجاه المكاني</th>
+          <th>الملاحظة</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>2005 → 2015</td>
+          <td>انخفاض طفيف في كثافة الغطاء النباتي – تراجع محدود في المزارع</td>
+          <td>الشرق – الجنوب الشرقي</td>
+          <td>بداية تأثير التحول العمراني على المناطق الزراعية</td>
+        </tr>
+        <tr>
+          <td>2015 → 2025</td>
+          <td>تراجع واضح في NDVI – توسع المناطق ضعيفة الغطاء النباتي</td>
+          <td>جنوب وغرب المنطقة</td>
+          <td>زيادة الجفاف وتراجع نشاط الزراعة في عدة مناطق</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>🧩 التفسير العام</h3>
+    <p class="summary-text">
+      يشير التحليل من 2005 إلى 2025 إلى انخفاض ملحوظ في قوة وانتشار الغطاء النباتي، نتيجة التوسع 
+      العمراني والجفاف وتراجع النشاط الزراعي. وعلى الرغم من وجود تحسن محدود بالقرب من مصادر المياه، 
+      إلا أن الاتجاه العام يُظهر انخفاضًا مستمرًا في جودة وكثافة الغطاء النباتي عبر الزمن.
+    </p>
+  </div>
+</section>
+
+
+<section id="maps-gallery" class="content-section">
+  <h2> خرائط تبين اختلاف مؤشر رصد التغير خلال السنوات </h2>
+
+  
+    
+  <div class="maps-grid">
+    <div class="map-item">
+      <img src="imgs/التقرير الرابع/CHANGE DETECTION MAP (2005 - 2015).jpeg" alt="خريطة 2005">
+
+      <h3> مؤشر التغير لسنه 2005-2015</h3>
+
+    </div>
+
+    <div class="map-item">
+      <img src="imgs/التقرير الرابع/CHANGE DETECTION MAP (2015 - 2025).jpeg" alt="خريطة 2005">
+
+            <h3> مؤشر التغير لسنه 2015-2025</h3>
+
+      
+    </div>
+
+
+    <div class="map-item">
+          <img src="imgs/التقرير الرابع/CHANGE DETECTION MAP (2005 - 2025).jpeg" alt="خريطة 2005">
+
+        <h3> مؤشر التغير لسنه 2005-2025</h3>
+
+    </div>
+
+  
+
+  
+  </div>
+</section>
+
+
+
+<section id="burullus-change-analysis" class="analysis-section">
+  <h2>📍 تحليل التغير المرصود في منطقة البرلس — ثلاث فترات زمنية</h2>
+
+  <div class="analysis-content">
+    <h3>🔹 الفترة الأولى: الخريطة (1 → 2)</h3>
+    <ul>
+      <li><strong>1. زيادة ملحوظة في المساحات المائية:</strong>
+        يظهر توسّع في أجزاء من البحيرة مقارنة بالخريطة الأولى، خاصة في الجهة الشمالية،
+        مما يشير إلى تغيرات طبيعية أو توسع طفيف في مستوى المياه.
+      </li>
+      <li><strong>2. تراجع بسيط في المناطق الزراعية:</strong>
+        المناطق الزراعية المحيطة بالبحيرة تُظهر انخفاضًا طفيفًا في الكثافة النباتية، خصوصًا
+        في جنوب وجنوب شرق البرلس.
+      </li>
+      <li><strong>3. بداية ظهور مناطق مكشوفة:</strong>
+        بعض المساحات بدأت تتحول إلى أرض مكشوفة منخفضة الغطاء النباتي، خاصة غرب البحيرة.
+      </li>
+    </ul>
+
+    <h3>🔹 الفترة الثانية: الخريطة (2 → 3)</h3>
+    <ul>
+      <li><strong>1. انخفاض أوضح في الغطاء النباتي:</strong>
+        تظهر مساحات زراعية كانت متوسطة الكثافة في الخريطة الثانية وقد تراجعت بشكل واضح
+        في الخريطة الثالثة.
+      </li>
+      <li><strong>2. توسع الأراضي المكشوفة (لون بني/أصفر):</strong>
+        الاتجاه الأكثر وضوحًا في هذه الفترة هو زيادة المناطق الجافة أو غير المغطاة بالنبات،
+        خاصة غرب وجنوب البرلس.
+      </li>
+      <li><strong>3. ثبات نسبي قرب مصادر المياه:</strong>
+        المناطق القريبة من البحيرة أو المصارف الزراعية حافظت نسبيًا على وضعها.
+      </li>
+    </ul>
+
+    <h3>🔹 الفترة الثالثة: الخريطة (1 → 3) — التغير طويل المدى</h3>
+    <ul>
+      <li><strong>1. فقد كبير في الكثافة النباتية:</strong>
+        بعرض الخريطتين الأولى والثالثة يظهر تدهور واضح في الغطاء النباتي في معظم المناطق الجنوبية
+        والغربية.
+      </li>
+      <li><strong>2. زيادة المساحات المكشوفة عبر الزمن:</strong>
+        المناطق التي كانت زراعية أو متوسطة الغطاء أصبحت أكثر جفافًا في الخريطة الثالثة.
+      </li>
+      <li><strong>3. تغيرات طفيفة في البحيرة:</strong>
+        حجم البحيرة يُظهر تذبذبًا بسيطًا لكن بدون تغيّر واسع المدى.
+      </li>
+    </ul>
+
+    <h3>🧭 الاتجاه العام للتغير (Trend Summary)</h3>
+    <table class="trend-table">
+      <thead>
+        <tr>
+          <th>المقارنة</th>
+          <th>التغير الرئيسي</th>
+          <th>الاتجاه المكاني</th>
+          <th>ملاحظات</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>خريطة 1 → خريطة 2</td>
+          <td>تراجع بسيط في الزراعة + توسع محدود مائي</td>
+          <td>جنوب وشرق البرلس</td>
+          <td>بداية ضعف الكثافة النباتية</td>
+        </tr>
+        <tr>
+          <td>خريطة 2 → خريطة 3</td>
+          <td>تراجع واضح في NDVI وزيادة أراضٍ مكشوفة</td>
+          <td>جنوب وغرب المنطقة</td>
+          <td>تسارع في فقدان الغطاء النباتي</td>
+        </tr>
+        <tr>
+          <td>خريطة 1 → خريطة 3</td>
+          <td>انخفاض كبير وممتد في الغطاء النباتي</td>
+          <td>جنوب وغرب البرلس</td>
+          <td>تغير طويل المدى بسبب الجفاف والتوسع العمراني</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>🧩 التفسير العام</h3>
+    <p class="summary-text">
+      تشير المقارنة بين الخرائط الثلاث إلى اتجاه واضح لتراجع الغطاء النباتي في منطقة البرلس عبر الزمن،
+      خاصة في المناطق البعيدة عن البحيرة. بينما تُظهر المناطق المحيطة بالمياه ثباتًا نسبيًا،
+      فإن الاتجاه العام يوضح توسع الأراضي المكشوفة وتراجع الزراعة بفعل الجفاف والأنشطة البشرية.
+    </p>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+<section id="maps-gallery" class="content-section">
+  <h2> الخريطه الطبوغرافيه   </h2>
+
+  <div class="maps-grid">
+    <div class="map-item">
+      <img src="imgs/التقرير الرابع/TPI.jpeg" alt="خريطة 2005">
+      <!-- <h3> مؤشر المياه لسنه 2015</h3> -->
+    </div>
+
+  
+  
+
+  
+  </div>
+</section>
+
+
+<section id="topographic-analysis" class="analysis-section">
+  <h2>🗺️ تحليل الخريطة الطبوغرافية لمنطقة بحيرة البرلس</h2>
+
+  <div class="analysis-content">
+    <h3>🔹 وصف عام للخريطة</h3>
+    <ul>
+      <li><strong>1. مستوى الارتفاعات المنخفضة حول البحيرة:</strong>
+        تظهر الخريطة أن المنطقة المحيطة ببحيرة البرلس ذات ارتفاعات منخفضة جدًا، 
+        حيث تسجّل أغلب المناطق قيمًا قريبة من مستوى سطح البحر، مما يجعلها بيئة مناسبة للبحيرات والمناطق الرطبة.
+      </li>
+
+      <li><strong>2. انتشار المناطق الرطبة والأراضي السبخية:</strong>
+        الجانب الجنوبي والجنوب الشرقي من البحيرة يحتوي على امتداد واسع من الأراضي السبخية، 
+        وهو ما توضحه خطوط الكنتور المتقاربة بدرجة بسيطة أو شبه المسطّحة.
+      </li>
+
+      <li><strong>3. كثافة أكبر للكتل الرملية في الجهات الغربية:</strong>
+        تشير الخريطة إلى وجود كثبان رملية وتراكمات رملية قرب الساحل الغربي، 
+        وتظهر بشكل واضح في شكل تدرّجات بسيطة في خطوط الارتفاع.
+      </li>
+
+      <li><strong>4. مناطق الاستيطان والخطوط العمرانية:</strong>
+        القرى الممتدة على الحواف الجنوبية والغربية تظهر بوضوح داخل مناطق ارتفاع طفيف، 
+        غالبًا 1–3 متر فوق مستوى البحيرة، ما يساعدها على تجنب الغمر.
+      </li>
+
+      <li><strong>5. ممرات مائية ومجاري تصريف:</strong>
+        تظهر الخريطة شبكة القنوات والمجاري التي تتصل بالبحيرة، 
+        والتي تُعد جزءًا أساسيًا من نظام الصرف الزراعي في المنطقة.
+      </li>
+    </ul>
+
+    <h3>🧭 أهم المظاهر الطبوغرافية في المنطقة</h3>
+    <table class="trend-table">
+      <thead>
+        <tr>
+          <th>العنصر الطبوغرافي</th>
+          <th>الوصف</th>
+          <th>الموقع ضمن الخريطة</th>
+          <th>الأهمية</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>الارتفاعات المنخفضة</td>
+          <td>سطح مستوٍ وقريب من مستوى البحر</td>
+          <td>شرق وجنوب البحيرة</td>
+          <td>يساعد على تكوّن المسطحات الرطبة والسبخات</td>
+        </tr>
+        <tr>
+          <td>الأراضي السبخية</td>
+          <td>تربة مالحة ومشبعة بالمياه</td>
+          <td>جنوب وجنوب شرق البحيرة</td>
+          <td>مؤشر على الرطوبة العالية والملوحة</td>
+        </tr>
+        <tr>
+          <td>الكثبان الرملية</td>
+          <td>تجميعات رملية ذات ارتفاع بسيط</td>
+          <td>غرب البحيرة</td>
+          <td>تؤثر على اتجاه الرياح وحركة الرمال</td>
+        </tr>
+        <tr>
+          <td>المناطق العمرانية</td>
+          <td>ارتفاع بسيط عن مستوى البحيرة</td>
+          <td>الجنوب والغرب</td>
+          <td>تقليل مخاطر الغمر الموسمي</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>🧩 التفسير العام</h3>
+    <p class="summary-text">
+      تُظهر الخريطة الطبوغرافية لبحيرة البرلس بيئة منخفضة وواسعة تهيمن عليها البحيرة والمناطق الرطبة، 
+      مع وجود مرتفعات بسيطة في الجهات الغربية والجنوبية حيث تنتشر التجمعات العمرانية. 
+      كما تؤكد الخريطة على أهمية القنوات والمجاري المتصلة بالبحيرة في تنظيم مستويات المياه 
+      ودعم الأنشطة الزراعية في المنطقة.
+    </p>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+<section id="maps-gallery" class="content-section">
+  <h2> soil moisture index map </h2>
+
+  
+    
+  <div class="maps-grid">
+    <div class="map-item">
+      <img src="التقرير الاخير/1.jpg" alt="خريطة 2005">
+
+      <h3> مؤشر التغير لسنه 2005-2015</h3>
+
+    </div>
+
+    <div class="map-item">
+      <img src="التقرير الاخير/2.jpg" alt="خريطة 2005">
+
+            <h3> مؤشر التغير لسنه 2015-2025</h3>
+
+      
+    </div>
+
+
+    <div class="map-item">
+          <img src="التقرير الاخير/3.jpg" alt="خريطة 2005">
+
+        <h3> مؤشر التغير لسنه 2005-2025</h3>
+
+    </div>
+
+  
+
+  
+  </div>
+</section>
+
+
+<section id="soil-moisture-change-analysis" class="analysis-section">
+  <h2>📍 تحليل التغير المرصود في مؤشر رطوبة التربة (SMI) — ثلاث فترات زمنية</h2>
+
+  <div class="analysis-content">
+
+    <h3>🔹 الفترة الأولى: الخريطة (1 → 2)</h3>
+    <ul>
+      <li><strong>1. زيادة طفيفة في رطوبة التربة:</strong>
+        تُظهر الخريطة الثانية ارتفاعًا محدودًا في مستويات الرطوبة في بعض المناطق خاصة
+        بالقرب من البحيرة أو المناطق المنخفضة.
+      </li>
+      <li><strong>2. تراجع الرطوبة في مناطق أخرى:</strong>
+        مناطق جنوب وغرب البرلس تُظهر انخفاضًا بسيطًا في قيمة مؤشر رطوبة التربة مقارنة بالخريطة الأولى.
+      </li>
+      <li><strong>3. بداية ظهور مناطق جافة:</strong>
+        هناك بقع بدأت تتحول إلى مستويات رطوبة أقل، خصوصًا في المناطق البعيدة عن مصادر المياه.
+      </li>
+    </ul>
+
+    <h3>🔹 الفترة الثانية: الخريطة (2 → 3)</h3>
+    <ul>
+      <li><strong>1. انخفاض واضح في رطوبة التربة:</strong>
+        تظهر الخريطة الثالثة تراجعًا كبيرًا في SMI مقارنة بالخريطة الثانية، خاصة في الجزء الجنوبي والغربي.
+      </li>
+      <li><strong>2. زيادة المناطق الجافة:</strong>
+        المناطق ذات القيم المنخفضة (SMI منخفض) أصبحت أكثر اتساعًا، ما يدل على جفاف أعلى.
+      </li>
+      <li><strong>3. ثبات نسبي قرب البحيرة:</strong>
+        المناطق القريبة من المياه احتفظت بقيم SMI أعلى نسبيًا مقارنة بالمناطق البعيدة.
+      </li>
+    </ul>
+
+    <h3>🔹 الفترة الثالثة: الخريطة (1 → 3) — التغير طويل المدى</h3>
+    <ul>
+      <li><strong>1. فقد كبير في رطوبة التربة:</strong>
+        مقارنة الخريطة الأولى بالثالثة توضح تراجعًا ممتدًا وواضحًا في مستويات الرطوبة في معظم أنحاء المنطقة.
+      </li>
+      <li><strong>2. توسع كبير في المناطق الجافة:</strong>
+        المناطق التي كانت رطبة أو متوسطة الرطوبة أصبحت أقل رطوبة بشكل عام في الخريطة الثالثة.
+      </li>
+      <li><strong>3. ثبات نسبي في المناطق القريبة من مصادر المياه:</strong>
+        تأثير البحيرة والمصارف ساعد في الحفاظ على مستويات رطوبة أفضل مقارنة بباقي المناطق.
+      </li>
+    </ul>
+
+    <h3>🧭 الاتجاه العام للتغير (Trend Summary)</h3>
+    <table class="trend-table">
+      <thead>
+        <tr>
+          <th>المقارنة</th>
+          <th>التغير الرئيسي</th>
+          <th>الاتجاه المكاني</th>
+          <th>ملاحظات</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>خريطة 1 → خريطة 2</td>
+          <td>زيادة طفيفة في الرطوبة + انخفاض محدود جنوبًا</td>
+          <td>جنوب وغرب البرلس</td>
+          <td>ظهور أولي لمناطق جافة</td>
+        </tr>
+        <tr>
+          <td>خريطة 2 → خريطة 3</td>
+          <td>تراجع واضح في رطوبة التربة وزيادة الجفاف</td>
+          <td>جنوب وغرب المنطقة</td>
+          <td>تسارع في انخفاض SMI</td>
+        </tr>
+        <tr>
+          <td>خريطة 1 → خريطة 3</td>
+          <td>انخفاض كبير وطويل المدى في رطوبة التربة</td>
+          <td>جنوب وغرب البرلس</td>
+          <td>تأثيرات الجفاف وتراجع المياه السطحية</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>🧩 التفسير العام</h3>
+    <p class="summary-text">
+      تشير المقارنة الطويلة بين الخرائط الثلاث لمؤشر رطوبة التربة إلى وجود اتجاه واضح نحو الجفاف التدريجي،
+      خاصة في المناطق المرتفعة أو البعيدة عن البحيرة. بينما تحافظ المناطق القريبة من المياه على مستويات
+      رطوبة أفضل، فإن التغير العام يعكس زيادة في المناطق الجافة نتيجة العوامل المناخية وتراجع مصادر المياه.
+    </p>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+<section id="vegetation-index-change-analysis" class="analysis-section">
+  <h2>📍 تحليل التغير المرصود في مؤشر الغطاء النباتي (Vegetation Index) — ثلاث فترات زمنية</h2>
+
+  <div class="analysis-content">
+
+    <h3>🔹 الفترة الأولى: الخريطة (1 → 2)</h3>
+    <ul>
+      <li><strong>1. تحسّن طفيف في الغطاء النباتي:</strong>
+        تُظهر الخريطة الثانية زيادة محدودة في قيم مؤشر الغطاء النباتي في بعض المناطق الزراعية،
+        خاصة في الجزء الشرقي والشمالي الشرقي.
+      </li>
+      <li><strong>2. تراجع بسيط في مناطق أخرى:</strong>
+        بعض المناطق في الجنوب والغرب تُظهر انخفاضًا طفيفًا في الكثافة النباتية مقارنة بالخريطة الأولى.
+      </li>
+      <li><strong>3. ظهور مناطق منخفضة الغطاء النباتي:</strong>
+        بعض البقع بدأت تتخذ قيم أقل من المتوسط، مما يشير لبداية الإجهاد النباتي.
+      </li>
+    </ul>
+
+    <h3>🔹 الفترة الثانية: الخريطة (2 → 3)</h3>
+    <ul>
+      <li><strong>1. انخفاض واضح في مؤشر الغطاء النباتي:</strong>
+        الخريطة الثالثة توضح تراجعًا كبيرًا في قيم الغطاء النباتي في معظم المناطق المحيطة بالبرلس.
+      </li>
+      <li><strong>2. توسع مناطق ذات قيم NDVI منخفضة:</strong>
+        تتزايد المناطق التي تُظهر انخفاضًا ملحوظًا في الكثافة النباتية، خاصة في الجنوب والغرب.
+      </li>
+      <li><strong>3. ثبات نسبي حول البحيرة:</strong>
+        تظل المناطق القريبة من المسطحات المائية ذات قيم نباتية أفضل نسبيًا.
+      </li>
+    </ul>
+
+    <h3>🔹 الفترة الثالثة: الخريطة (1 → 3) — التغير طويل المدى</h3>
+    <ul>
+      <li><strong>1. فقد كبير في الكثافة النباتية:</strong>
+        مقارنة الخريطة الأولى بالثالثة توضح تراجعًا ممتدًا في قيم NDVI، خاصة في المناطق الجنوبية والغربية.
+      </li>
+      <li><strong>2. توسع المناطق ذات الغطاء النباتي الضعيف:</strong>
+        المناطق التي كانت ذات كثافة نباتية جيدة أصبحت أقل بكثير في الخريطة الثالثة.
+      </li>
+      <li><strong>3. بقاء نسبي للمناطق الزراعية المنظمة:</strong>
+        بعض المناطق الزراعية المخدومة ما زالت تحافظ على قيم متوسطة رغم التراجع العام.
+      </li>
+    </ul>
+
+    <h3>🧭 الاتجاه العام للتغير (Trend Summary)</h3>
+    <table class="trend-table">
+      <thead>
+        <tr>
+          <th>المقارنة</th>
+          <th>التغير الرئيسي</th>
+          <th>الاتجاه المكاني</th>
+          <th>ملاحظات</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>خريطة 1 → خريطة 2</td>
+          <td>تحسّن بسيط شرقًا وانخفاض محدود جنوبًا</td>
+          <td>شرق وجنوب البرلس</td>
+          <td>ظهور بوادر اختلاف في الكثافة النباتية</td>
+        </tr>
+        <tr>
+          <td>خريطة 2 → خريطة 3</td>
+          <td>تراجع واضح في NDVI وزيادة المناطق المنخفضة</td>
+          <td>جنوب وغرب المنطقة</td>
+          <td>تأثيرات جفاف وتدهور زراعي</td>
+        </tr>
+        <tr>
+          <td>خريطة 1 → خريطة 3</td>
+          <td>انخفاض كبير وطويل المدى في الغطاء النباتي</td>
+          <td>جنوب وغرب البرلس</td>
+          <td>تدهور مستمر في النمو النباتي بسبب التغير المناخي واستخدام الأراضي</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>🧩 التفسير العام</h3>
+    <p class="summary-text">
+      تشير مقارنة خرائط مؤشر الغطاء النباتي إلى اتجاه واضح نحو انخفاض الكثافة النباتية عبر الزمن، 
+      خاصة في المناطق البعيدة عن البحيرة. بينما تظل المناطق القريبة من المياه في وضع أفضل، 
+      فإن الاتجاه العام يُظهر زيادة في المناطق ذات الغطاء النباتي الضعيف، مما يعكس تأثيرات الجفاف 
+      وتراجع النشاط الزراعي والتوسع العمراني.
+    </p>
+
+  </div>
+</section>
+
+
+
+
+
+<button id="scrollTopBtn" class="scroll-top-btn">
+  <i class="fas fa-compass"></i>
+</button>
+
+
+<script>
+  const scrollBtn = document.getElementById("scrollTopBtn");
+
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 300) {
+      scrollBtn.classList.add("show");
+    } else {
+      scrollBtn.classList.remove("show");
+    }
+  });
+
+  scrollBtn.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+</script>
+
+  <!-- Leaflet -->
+   <!-- لازم تضيف مكتبة jspdf -->
+
+<!-- 🧠 سكربت التصدير بتاعك -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+
+   
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <!-- JS -->
+   
+  <script src="script.js"></script>
+</body>
+</html>
